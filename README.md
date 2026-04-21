@@ -258,3 +258,7 @@ Potential improvements to consider:
 ---
 
 **Built with React, TypeScript, and Tailwind CSS**
+=======
+# Portfolio
+this is my personal beginner level portfolio
+>>>>>>> de8694b3eb86fb1fdb5d91da148a084a1e96fbb2
